@@ -155,3 +155,16 @@ ul.list.tight li { margin-bottom: 6px; }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; max-width: var(--measure); margin-top: 20px; }
 .gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
 .gallery-video { display: block; width: 100%; max-width: var(--measure); margin-top: 12px; border-radius: 8px; background: #000; }
+
+/* ---------- Essay page: smaller, lighter text so it is easy to read ---------- */
+.essay-page main h2 { margin-bottom: 4px; }
+.essay-page main .byline { margin: 0 0 28px; font-size: 17px; color: #8A8A85; }
+.essay-page main p:not(.byline) { font-size: 15px; font-weight: 400; line-height: 1.7; margin-bottom: 16px; }
+.essay-page main p.back { margin: 0 0 24px; font-size: 15px; }
+.essay-page main p.back-end { margin: 28px 0 0; }
+.essay-page main p.byline { font-size: 17px; }
+
+/* Essays list: no bullets */
+.plain { list-style: none; margin: 0; padding: 0; }
+.plain li { margin: 0 0 10px; padding: 0; }
+.plain li::before { content: none; }
