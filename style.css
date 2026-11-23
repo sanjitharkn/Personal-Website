@@ -13,7 +13,7 @@
   --accent: #C8643C;
 
   /* type scale */
-  --fs-title: 18px;    /* page title (Projects, Notes, Contact) */
+  --fs-title: 18px;    /* page title (Projects, Essays, Contact) */
   --fs-title-2: 32px;  /* secondary title (awards) */
   --fs-name: 44px;     /* name on the about page */
   --fs-section: 18px;  /* section subheading (bold, lowercase) */
@@ -125,7 +125,7 @@ ul.list.tight li { margin-bottom: 6px; }
 .projects-page main a, .projects-page main a.small { color: var(--ink); font-size: 18px; }
 .projects-page main a:hover { color: var(--muted); }
 
-/* ---------- Projects, Notes, Contact: three levels, getting smaller and lighter ---------- */
+/* ---------- Projects, Essays, Contact: three levels, getting smaller and lighter ---------- */
 /* 1. page title: Lora 700, about 2x the body size (the only place Lora is used) */
 .lora-page main h2 { font-family: var(--font-lora); font-size: 36px; font-weight: 700; line-height: 1.2; }
 /* 2. section headings: Inter 600, body size */
@@ -134,7 +134,7 @@ ul.list.tight li { margin-bottom: 6px; }
 .lora-page main a, .lora-page main a.small { color: var(--ink); }
 .lora-page main a:hover { color: var(--muted); }
 
-/* ---------- Projects, Notes, Contact: extremely compact spacing ---------- */
+/* ---------- Projects, Essays, Contact: extremely compact spacing ---------- */
 .lora-page main h2 { margin: 0 0 20px; }
 .lora-page main h2 + h3 { margin-top: 0; }
 .lora-page main h3 { margin: 28px 0 8px; line-height: 1.5; }
