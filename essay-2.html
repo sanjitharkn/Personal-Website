@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E = mc² - Sanjitha Radhakrishnan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600&family=Lora:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+  <style>.eq{text-align:center;margin:1em 0;overflow-x:auto}.eq .katex{font-size:1.04em}</style>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+  <script defer>document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll(".eq").forEach(function(e){katex.render(e.dataset.tex,e,{displayMode:true,throwOnError:false})})})</script>
+</head>
+<body class="lora-page essay-page">
+  <div class="layout">
+  <aside class="sidebar">
+    <nav aria-label="Site sections">
+        <a href="index.html" data-text="About me">About me</a>
+        <a href="projects.html" data-text="Projects">Projects</a>
+        <a href="essays.html" class="is-active" aria-current="page" data-text="Essays">Essays</a>
+        <a href="contact.html" data-text="Contact">Contact</a>
+    </nav>
+  </aside>
+
+    <main>
+    <p class="back"><a href="essays.html">&larr; Back</a></p>
+    <h2>E = mc²</h2>
+    <p class="byline">by Sanjitha</p>
+    <p>Every single person in their life would have at least once come across this formula. One of the defining formulas in physics by Albert Einstein.</p>
+    <p>Well, I came across this formula for the first time in class when my physics teacher was teaching the concept of the nuclei. Since then, this formula has been quite a fascination for me. Until then, conservation of mass and conservation of energy were two different concepts, but now they are actually interrelated. It fascinated me because of this one fact that I could travel at the speed of light if ever my mass was zero.</p>
+    <p>Now, I have a lot of questions. How is it used? What happens if the speed is more than 'c', or is there a way I can ever be faster than light?</p>
+    <p>Researching, I actually discovered that the actual formula is:</p>
+    <div class="eq" data-tex="E = \dfrac{mc^2}{\sqrt{1 - \dfrac{v^2}{c^2}}}"></div>
+    <p>Well, that makes a lot of sense because when (v^2 &lt;&lt; c^2), the equation :</p>
+    <div class="eq" data-tex="E = \dfrac{mc^2}{\sqrt{1 - \dfrac{v^2}{c^2}}}"></div>
+    <p>Becomes,</p>
+    <div class="eq" data-tex="E = mc^2"></div>
+    <p>The denominator is almost 1,  so we ignore it.</p>
+    <p>And when (v^2 = c^2), the denominator becomes zero, energy is almost infinity and it means sadly we can never reach the speed of light because we have mass.</p>
+    <p>But if (v^2 &gt; c^2), it's not defined for an ordinary object with mass.</p>
+    <p>So actually, the denominator is the most important, because it helps us eliminate and use just (E = mc^2). I wonder why people leave the poor denominator out.</p>
+    <p>Well, then I asked: Can nothing ever, ever  go at the speed of light?</p>
+    <p>Turns out it can, but in a medium. The speed of light reduces in a medium like water or glass, and tiny charged particles can actually go faster than the speed of light in that medium. It then creates a bright blue glow, and it's called Cherenkov radiation.</p>
+    <p>Fascinating , right!</p>
+    <p>The part we ignore is actually the most important part of the formula!</p>
+    <p class="back back-end"><a href="essays.html">&larr; Back</a></p>
+  </main>
+  </div>
+</body>
+</html>
